@@ -1,0 +1,35 @@
+# API Keys
+ASSEMBLYAI_API_KEY=87c59
+GOOGLE_CLOUD_TTS_CREDENTIALS=google-credentials.json
+OPENAI_API_KEY=sk-
+GROQ_API_KEY=gsk_
+# LLM Configuration
+LLM_PROVIDER=openai  # Options: openai, groq
+LLM_MODEL=gpt-4  # or llama-3.1-70b-versatile for Groq
+LLM_TEMPERATURE=0.7
+LLM_MAX_TOKENS=500
+
+# TTS Configuration
+TTS_VOICE_NAME=en-US-Neural2-F  # Google TTS voice
+TTS_LANGUAGE_CODE=en-US
+TTS_SPEAKING_RATE=1.0
+TTS_PITCH=0.0
+
+# STT Configuration
+STT_LANGUAGE=en_us
+STT_SAMPLE_RATE=16000
+
+# Interview Settings
+SILENCE_THRESHOLD_SECONDS=20
+MAX_INTERVIEW_DURATION_MINUTES=30
+QUESTIONS_PER_INTERVIEW=5
+ENABLE_FOLLOW_UP_QUESTIONS=true
+
+# Server Settings
+HOST=0.0.0.0
+PORT=8000
+DEBUG=true
+
+# Logging
+LOG_LEVEL=INFO
+TRANSCRIPT_DIR=logs/transcripts

@@ -1,0 +1,45 @@
+# Core Dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# HTTP Client
+aiohttp==3.9.1
+httpx==0.26.0
+
+# Logging
+loguru==0.7.2
+
+# Data Processing
+python-multipart==0.0.6
+
+# Pipecat AI - Voice Pipeline Framework with WebRTC
+# SmallWebRTC requires the webrtc extra
+pipecat-ai[openai,google,assemblyai,silero,webrtc]>=0.0.98
+
+# LLM Providers
+openai>=1.0.0
+groq>=0.4.0
+
+# STT - AssemblyAI
+assemblyai>=0.17.0
+
+# TTS - Google Cloud
+google-cloud-texttospeech>=2.14.0
+
+# WebRTC support
+aioice>=0.9.0
+aiortc>=1.6.0
+
+# Audio Processing
+numpy>=1.24.0
+scipy>=1.11.0
+av>=10.0.0
+
+# Development
+pytest==7.4.3
+pytest-asyncio==0.23.2
+black==23.12.1
+ruff==0.1.9

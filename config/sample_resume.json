@@ -1,0 +1,36 @@
+{
+  "candidate_id": "sample_001",
+  "name": "Sample Candidate",
+  "email": "candidate@example.com",
+  "phone": "+1-555-0000",
+  "location": "Remote",
+  "summary": "Software engineer with experience in backend systems, cloud infrastructure, and API development.",
+  "experience": [
+    {
+      "company": "Example Company",
+      "position": "Software Engineer",
+      "duration": "Jan 2022 - Present",
+      "location": "Remote",
+      "responsibilities": [
+        "Developed and maintained backend services",
+        "Implemented cloud infrastructure solutions",
+        "Collaborated with cross-functional teams"
+      ],
+      "technologies": ["Python", "AWS", "Docker"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "Example University",
+      "graduation_year": 2022,
+      "gpa": "3.5/4.0"
+    }
+  ],
+  "skills": {
+    "languages": ["Python", "JavaScript"],
+    "backend": ["FastAPI", "Express.js"],
+    "cloud": ["AWS", "Docker"],
+    "tools": ["Git", "Linux"]
+  }
+}
